@@ -170,4 +170,4 @@ To build these nodes please follow the respective node's README
 
 ### Next steps
 
-See the [ROS bag file demo](https://github.com/Autoware-AI/autoware.ai/wiki/ROSBAG-Demo) for how to start Autoware.AI using some sample data.
+See the [ROS bag file demo](https://github.com/Autoware-AI/autoware_ai_documentation/wiki/ROSBAG-Demo) for how to start Autoware.AI using some sample data.
