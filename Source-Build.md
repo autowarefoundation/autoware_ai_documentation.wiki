@@ -64,7 +64,7 @@ See [Requirements](Source-Build#requirements) above for which CUDA version to us
 **NOTE**: To enable CUDA support on Melodic, Eigen is required to be updated.<br>
 **WARNING: This might break your system, or the compilation of other programs**
 ```
-$ cd && wget http://bitbucket.org/eigen/eigen/get/3.3.7.tar.gz #Download Eigen
+$ cd && wget https://gitlab.com/libeigen/eigen/-/archive/3.3.7/eigen-3.3.7.zip #Download Eigen
 $ mkdir eigen && tar --strip-components=1 -xzvf 3.3.7.tar.gz -C eigen #Decompress
 $ cd eigen && mkdir build && cd build && cmake .. && make && make install #Build and install
 $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary files
