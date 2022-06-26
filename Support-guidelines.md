@@ -17,7 +17,7 @@ Choose appropriate resources depending on what kind of help you need and read th
 
 # Documentation
 
-The [Autoware wiki](https://github.com/Autoware-AI/autoware.ai/wiki) provides information mainly on contributing to Autoware, including developer guidelines.
+The [Autoware wiki](https://github.com/autowarefoundation/autoware_ai_documentation/wiki) provides information mainly on contributing to Autoware, including developer guidelines.
 If you are interested in contributing a bug fix, a new feature, or an entire new module to Autoware, stop by the wiki first and check the Developer's Guide.
 Complying with the Developer's Guide will ensure that your pull request gets merged faster.
 

@@ -228,8 +228,8 @@ If you feel particularly strongly about a feature being released soon and have t
 ## Issue labels
 
 Issues and merge requests are [tagged with labels](https://help.github.com/en/github/managing-your-work-on-github/about-labels) that describe their current step in the development process, as well as additional aspects such as needing more information from the original reporter.
-See the [labels page](https://github.com/Autoware-AI/autoware.ai/labels) for a list of labels used and their meaning.
+See the [labels page](https://github.com/autowarefoundation/autoware/labels) for a list of labels used and their meaning.
 
-If you are new to Autoware and looking for a feature or bug-fix to implement, look for those that have the [Good first issue](https://github.com/Autoware-AI/autoware.ai/labels/good%20first%20issue) label.
+If you are new to Autoware and looking for a feature or bug-fix to implement, look for those that have the [Good first issue](https://github.com/autowarefoundation/autoware/labels/good%20first%20issue) label.
 
 If you are filing a new issue or making a merge request, use either the `Bug` label, for bug reports and bug fixes, or the `Enhancement` label, for new or improved features and feature requests.

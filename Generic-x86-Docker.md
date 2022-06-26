@@ -32,16 +32,16 @@ The pre-built Autoware containers include all of the necessary prerequisites for
 
 1. Clone the `docker` repository and move into the `generic` docker folder.
    ``` bash
-   $ git clone https://github.com/Autoware-AI/docker.git
+   $ git clone https://github.com/autowarefoundation/autoware_ai_docker.git
    $ cd docker/generic
    ```
 
 2. Use the `run.sh` script to start and enter the Docker container.
    ``` bash
    $ ./run.sh
-   ``` 
+   ```
    **Note 1**: By default, the above script will run a Docker container which is pre-compiled, based on Ubuntu 18.04 / ROS Melodic, with CUDA / NVidia Docker support enabled, using the latest official release of Autoware. Several flags can be passed to the `./run.sh` script to change this behavior. Run `./run.sh -h` to see all available flags.
-   
+
    **Note 2**: By default, the container will use the `latest-` Docker tag which will run the most recently-released version of Autoware. To change to an older version of Autoware, use the `-t` or `--tag-prefix` flag with the version (e.g. `./run.sh -t 1.10.0` for v1.10.0).
 
 ### Case 2: Using Autoware Docker Containers without Source Code Included
@@ -54,11 +54,11 @@ The "base" Autoware containers include a supported version of Ubuntu with all Au
 
 1. Clone the `docker` repository and move into the `generic` docker folder.
    ``` bash
-   $ git clone https://github.com/Autoware-AI/docker.git
+   $ git clone https://github.com/autowarefoundation/autoware_ai_docker.git
    $ cd docker/generic
-   ``` 
+   ```
 
-2. Before building the container, you can modify the Dockerfile files in the `generic` folder to change the generated container. Once you have modified them to your liking, build the docker container using the `build.sh` script: 
+2. Before building the container, you can modify the Dockerfile files in the `generic` folder to change the generated container. Once you have modified them to your liking, build the docker container using the `build.sh` script:
    ``` bash
    $ ./build.sh
    ```
@@ -68,6 +68,6 @@ The "base" Autoware containers include a supported version of Ubuntu with all Au
 3. By default, the `build.sh` script creates a container prefixed with `local-`. To run and enter the container that you just built using the default options, use the following command:
    ``` bash
    $ ./run.sh -t local
-   ``` 
+   ```
 
   **Note**: Several command-line options are available to change the default behavior of this script. To see them, type: `./run.sh --help`.
