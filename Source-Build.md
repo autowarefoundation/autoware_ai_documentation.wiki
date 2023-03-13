@@ -87,14 +87,14 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
    For the 1.12.0 release:
 
    ```
-   $ wget -O autoware.ai.repos "https://raw.githubusercontent.com/autowarefoundation/autoware.ai/1.12.0/autoware.ai.repos"
+   $ wget -O autoware.ai.repos "https://raw.githubusercontent.com/autowarefoundation/autoware_ai/1.12.0/autoware.ai.repos"
    ```
    _For newer releases, replace 1.12.0 with the version you want to install._
 
    For the master version (bleeding edge):
 
    ```
-   $ wget -O autoware.ai.repos "https://raw.githubusercontent.com/autowarefoundation/autoware/autoware-ai/autoware.ai.repos"
+   $ wget -O autoware.ai.repos "https://raw.githubusercontent.com/autowarefoundation/autoware_ai/autoware.ai.repos"
    ```
 
 1. Download Autoware.AI into the workspace.
@@ -129,7 +129,7 @@ $ cd && rm -rf 3.3.7.tar.gz && rm -rf eigen #Remove downloaded and temporary fil
 
    ```
    $ cd $HOME
-   $ git clone https://github.com/autowarefoundation/autoware.git
+   $ git clone https://github.com/autowarefoundation/autoware_ai.git
    $ cd autoware
    ```
 
